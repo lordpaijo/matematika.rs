@@ -10,11 +10,10 @@ mod integral {
 
         // menggunakan looping
         for i in 1..n{
-            let x = a * h;
-            sum += f_x
+            let x = batas_bawah * area_trapezoid;
+            area_trapezoid += f_x;
         }
-
-        sum * h
+        area_trapezoid * delta_x;
     } 
 }
 
